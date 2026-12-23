@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentcost-guard-lite"
+version = "1.0.0"
+description = "AgentCost Guard Lite - zero-dependency audit of always-loaded AI agent instruction files (CLAUDE.md, AGENTS.md, Cursor rules) and their per-turn token cost"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "kentsmallt" }]
+requires-python = ">=3.9"
+keywords = ["ai-agents", "claude-code", "cursor", "token-usage", "llm-cost", "context-engineering", "audit", "cli"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+agentcost = "agentcost.cli:main"
+agentcost-guard-lite = "agentcost.cli:main"
+
+[project.urls]
+Homepage = "https://kentsmallt.github.io/devsecops-kits/"
+Repository = "https://github.com/kentsmallt/agentcost-guard-lite"
+"Pro Kit" = "https://nutty230.gumroad.com/l/agentcost-guard-kit"
+"Gumroad Store" = "https://nutty230.gumroad.com"
+
+[tool.setuptools]
+packages = ["agentcost"]
+
+[tool.setuptools.package-data]
+agentcost = ["prices.json"]
