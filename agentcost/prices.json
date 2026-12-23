@@ -1,0 +1,29 @@
+{
+  "_comment": "USD per 1,000,000 tokens. List prices compiled 2026-12-23 from public pricing references (Anthropic pricing page as cited by engineerfoodie.in, verified Oct 2026; OpenRouter catalogue rates stamped 2026-12-23 via overpayingforai.com). Providers change prices often: edit this file, or pass --prices your_prices.json. Subscription plans (Claude Pro/Max, ChatGPT Plus) do not bill per token; use token counts and the usage-limit notes instead.",
+  "as_of": "2026-12-23",
+  "models": {
+    "claude-opus-5-5":   {"provider": "anthropic", "input": 4.00, "output": 20.00, "cache_write_5m": 5.00,  "cache_write_1h": 8.00,  "cache_read": 0.20},
+    "claude-sonnet-5-5": {"provider": "anthropic", "input": 2.00, "output": 10.00, "cache_write_5m": 2.50,  "cache_write_1h": 4.00,  "cache_read": 0.10},
+    "claude-sonnet-5":   {"provider": "anthropic", "input": 2.00, "output": 10.00, "cache_write_5m": 2.50,  "cache_write_1h": 4.00,  "cache_read": 0.20},
+    "claude-haiku-5-5":  {"provider": "anthropic", "input": 0.10, "output": 0.50,  "cache_write_5m": 0.125, "cache_write_1h": 0.20,  "cache_read": 0.01},
+    "claude-opus-4-5":   {"provider": "anthropic", "input": 5.00, "output": 25.00, "cache_write_5m": 6.25,  "cache_write_1h": 10.00, "cache_read": 0.50},
+    "claude-sonnet-4-5": {"provider": "anthropic", "input": 3.00, "output": 15.00, "cache_write_5m": 3.75,  "cache_write_1h": 6.00,  "cache_read": 0.30},
+    "claude-haiku-4-5":  {"provider": "anthropic", "input": 1.00, "output": 5.00,  "cache_write_5m": 1.25,  "cache_write_1h": 2.00,  "cache_read": 0.10},
+    "gpt-6.2-sol":       {"provider": "openai",    "input": 2.00, "output": 10.00, "cache_write_5m": 2.00,  "cache_write_1h": 2.00,  "cache_read": 0.10},
+    "gpt-6-mini":        {"provider": "openai",    "input": 0.75, "output": 4.50,  "cache_write_5m": 0.75,  "cache_write_1h": 0.75,  "cache_read": 0.075},
+    "gemini-pro-latest": {"provider": "google",    "input": 4.00, "output": 20.00, "cache_write_5m": 4.00,  "cache_write_1h": 4.00,  "cache_read": 0.40},
+    "gemini-flash-latest":{"provider": "google",   "input": 1.50, "output": 7.50,  "cache_write_5m": 1.50,  "cache_write_1h": 1.50,  "cache_read": 0.15},
+    "deepseek-v4-flash": {"provider": "deepseek",  "input": 0.06, "output": 0.18,  "cache_write_5m": 0.06,  "cache_write_1h": 0.06,  "cache_read": 0.006}
+  },
+  "aliases": {
+    "opus": "claude-opus-5-5",
+    "sonnet": "claude-sonnet-5-5",
+    "haiku": "claude-haiku-5-5",
+    "gpt": "gpt-6.2-sol"
+  },
+  "fallback_family": {
+    "opus": "claude-opus-5-5",
+    "sonnet": "claude-sonnet-5-5",
+    "haiku": "claude-haiku-5-5"
+  }
+}

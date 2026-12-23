@@ -1,0 +1,7 @@
+---
+description: Global rules
+alwaysApply: true
+---
+- Answer concisely.
+- Prefer functional React components and hooks.
+- Keep imports sorted alphabetically.

@@ -1,0 +1,29 @@
+---
+description: SQL style
+globs: **/*.sql
+alwaysApply: false
+---
+- SQL rule 1: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 2: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 3: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 4: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 5: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 6: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 7: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 8: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 9: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 10: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 11: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 12: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 13: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 14: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 15: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 16: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 17: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 18: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 19: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 20: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 21: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 22: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 23: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
+- SQL rule 24: uppercase keywords, snake_case identifiers, one column per line in SELECT lists.
